@@ -676,4 +676,4 @@ The tenant dashboard and SaaS invoice show « Vérification de paiement en cours
 
 The company settings form defaults empty fields from the owning customer's registered details. It uses available billing address fields first and retains previously saved tenant settings. Saving is explicit. This release adds FR/EN/ES copy. Staged PHP tests using read-only data verified the company name, saved-value precedence, current receipt, pending and paid banners and isolation from an unrelated invoice. Files passed PHP lint and post-install checksum checks. The actual password-protected page layout was not visually inspected.
 
-The exact-name test account cleanup was inventoried in read-only mode. Deletion awaits the user's selection of the full matched list or the subset visible in the screenshot.
+After user confirmation, Perfex removed 28 test customers and their 28 contacts through its native deletion workflow. Checks confirmed the target IDs and names and the absence of linked SaaS tenants or business records before commit. An independent production query found zero remaining target customers and contacts.
