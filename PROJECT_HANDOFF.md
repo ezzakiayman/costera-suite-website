@@ -740,3 +740,10 @@ Local release, rollback location and previews: `recovered-live/dashboard-refresh
 
 Production workspace and customer dashboards now give the balance, overdue amount and paid total distinct violet, amber and green treatments. Amounts use responsive 20–26 px type. The shared setup guide emits no markup once all five steps are complete, including in its compact variant. PHP lint, 18 guide render states in three languages and eight dashboard viewport checks passed. Production served the updated stylesheet with matching SHA-256 on the direct and tenant-prefixed asset routes. The viewport checks used isolated dashboard previews. Local release, rollback location and preview: `recovered-live/dashboard-metric-emphasis/`.
 
+
+## 2026-11-29 · Dashboard widget redesign
+
+The core admin dashboard, tenant customer home, customizable dashboard and editor use shared widget styling. Quick statistics and quota cards use larger amounts and distinct colors. Financial status panels, tables, charts, calendar, tasks, tickets, and module cards share the Costera visual hierarchy. The existing widget settings button is a keyboard-accessible control and is visible on mobile. Escape closes its panel and returns focus. The native widget hooks, identifiers and save routes are retained.
+
+Six files were deployed with baseline and installed SHA-256 checks and PHP lint for the templates. An isolated authenticated CRM verified all 13 built-in widget IDs, role and customer navigation and persistence of visibility and order. Browser replay checked layout at 320, 390, 768 and 1440 pixels and exercised keyboard activation, hide/show, drop-zone preview and sortable initialization. Optional module and quota markup used representative browser fixtures. The new stylesheet was verified over HTTPS on the main and prefixed tenant paths. Each installed module's authenticated data and actions were not exhaustively exercised. Local release, validation evidence and rollback pointer: `recovered-live/dashboard-widget-redesign/`.
+
