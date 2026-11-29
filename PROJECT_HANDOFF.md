@@ -735,3 +735,8 @@ Costera's main admin dashboard received the shared title and authorized customer
 
 Local release, rollback location and previews: `recovered-live/dashboard-refresh/`.
 
+
+## 2026-11-29 · Dashboard indicators and completed setup
+
+Production workspace and customer dashboards now give the balance, overdue amount and paid total distinct violet, amber and green treatments. Amounts use responsive 20–26 px type. The shared setup guide emits no markup once all five steps are complete, including in its compact variant. PHP lint, 18 guide render states in three languages and eight dashboard viewport checks passed. Production served the updated stylesheet with matching SHA-256 on the direct and tenant-prefixed asset routes. The viewport checks used isolated dashboard previews. Local release, rollback location and preview: `recovered-live/dashboard-metric-emphasis/`.
+
