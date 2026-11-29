@@ -754,3 +754,10 @@ The main administration and tenant staff menus use a fixed, scrollable sidebar w
 
 Six files were deployed with verified baseline and installed SHA-256 hashes. PHP and JavaScript syntax checks passed. Isolated authenticated requests covered the primary admin, tenant admin and limited tenant staff menu. Browser replay using rendered navigation and native MetisMenu and Bootstrap behavior exercised submenus, profile drop-down, Settings and keyboard navigation at 320, 390, 768 and 1440 pixels for both workspace types. Production served the exact CSS and JS over HTTPS on direct and prefixed tenant paths. Authenticated UI interaction was tested in isolated recipe and browser replay. Local release, checks, preview images and rollback pointer: `recovered-live/sidebar-redesign/`.
 
+
+## 2026-11-29 · Initial results in CRM dropdowns
+
+The shared asynchronous dropdowns now load up to 20 options on first open and when their search field is cleared. The existing Bootstrap Select component retains its typed search and selected options. First results are enabled for the shared relation endpoint, catalogue search and timer task chooser. Customer and contact assignment checks apply before the preview limit. Client-dependent project fields preserve their selected customer filter. Initial relation responses contain only picker fields. Third-party search endpoints retain their own behavior.
+
+Seven files were installed with verified baselines and PHP/JavaScript syntax checks. Isolated authenticated checks covered active/assigned customers, contacts, project context, catalogue and assigned tasks, and retained typed search beyond the initial limit. Browser replay verified opening, filtering, clearing, selection retention and dependent choices at 390 and 1440 px using the installed picker library. The live asset was checked on direct and tenant-prefixed URLs. Form interactions were exercised in the isolated recipe and browser replay. Local release and rollback pointer: `recovered-live/dropdown-initial-results/`.
+
