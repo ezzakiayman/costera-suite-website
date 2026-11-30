@@ -761,3 +761,8 @@ The shared asynchronous dropdowns now load up to 20 options on first open and wh
 
 Seven files were installed with verified baselines and PHP/JavaScript syntax checks. Isolated authenticated checks covered active/assigned customers, contacts, project context, catalogue and assigned tasks, and retained typed search beyond the initial limit. Browser replay verified opening, filtering, clearing, selection retention and dependent choices at 390 and 1440 px using the installed picker library. The live asset was checked on direct and tenant-prefixed URLs. Form interactions were exercised in the isolated recipe and browser replay. Local release and rollback pointer: `recovered-live/dropdown-initial-results/`.
 
+
+## 2026-11-30 · TEST 07 — premier lot local
+
+Corrections candidates dans `recovered-live/test07/release/` : six libellés français de statut, deux libellés de conversion en BL, affichage de la référence du devis sur la facture HTML et PDF, et hauteur du menu latéral. La référence figée est prioritaire ; les anciennes factures utilisent les liaisons de devis du tenant. Quatre tests PHP sur données fictives passent. À 1280 × 640, Chrome atteint la dernière entrée des menus principal et tenant sans déplacer la page. Les cinq fichiers PHP passent le lint. Deux connexions SSH ont expiré avant authentification. Aucun déploiement ni test de portail en production. Avant livraison, comparer avec le code installé et fusionner uniquement les changements ciblés. Restent à traiter la régularisation documentée, le mapping fiscal figé, le parcours facture/BL dans les deux sens, la numérotation et la recette PDF sur deux tenants.
+
