@@ -770,3 +770,7 @@ Corrections candidates dans `recovered-live/test07/release/` : six libellés fra
 ## TEST 07 — premier lot installé
 
 Connexion SSH rétablie. Huit fichiers installés et vérifiés par SHA-256 après comparaison avec les sources en production et sauvegarde. La facture affiche la référence du devis dans la prévisualisation admin, la vue client et le modèle PDF. Le bouton depuis une facture possède son libellé propre. La version installée conserve la traduction du message de réception du justificatif. Quatre tests PHP du résolveur et sept contrôles de syntaxe réussis ; défilement testé localement en Chrome à 1280 × 640. La recette authentifiée et les téléchargements sur deux tenants restent ouverts, ainsi que les règles de régularisation, la filiation des BL et les mentions fiscales figées.
+
+## Widget Encaissements
+
+Le graphique des paiements dispose d’un conteneur dédié de hauteur comprise entre 210 et 280 px. Les vues initiale, hebdomadaire et mensuelle utilisent cette hauteur. Les traductions françaises du titre, des périodes et du lien vers le rapport ont été corrigées. Trois fichiers déployés après comparaison des empreintes et contrôle PHP. Neuf rendus Chrome sur données fictives à 390, 1157 et 1440 px ont mesuré 267 px pour une fenêtre de 890 px de haut. Aucun contrôle de données client en production. Dossier local : recovered-live/payment-chart.
