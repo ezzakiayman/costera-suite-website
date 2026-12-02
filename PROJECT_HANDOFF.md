@@ -802,3 +802,10 @@ Recette isolée de trente-deux PDF avec les modèles standard et les fichiers de
 Les modèles standard et personnalisé incluent en production le même en-tête de facture. Les dates et les références de devis figurent dans un bandeau, puis les coordonnées et identifiants fiscaux dans deux colonnes. Le numéro de devis provient du résolveur de l’application, qui privilégie la référence enregistrée à l’émission et consulte à défaut la liaison documentaire. Les factures autonomes omettent cette rubrique. Trois fichiers installés avec sauvegarde et vérification des empreintes.
 
 Les deux modèles ont été vérifiés en recette avec les téléchargements interne et client, un devis lié sans instantané et une facture indépendante. Le PDF réel signalé a ensuite été régénéré avec le moteur de production, contrôlé par extraction de texte et rendu visuel, et remis au demandeur en privé. Référence correcte, une page A4, total et montant en lettres vérifiés. Aucun document client inclus dans la publication.
+
+## Référence facultative du bon de commande sur facture
+
+Le formulaire de création et de modification propose un champ facultatif avec une aide visible. La valeur est conservée par facture et peut être effacée. Les espaces existants et futurs initialisent la colonne nullable au premier enregistrement du champ. L’en-tête PDF commun aux deux modèles affiche la référence à côté du devis quand elle existe. Six fichiers partagés déployés après sauvegarde, contrôle PHP et vérification des empreintes.
+
+En recette isolée, création, relecture, modification et effacement ont été testés sur les formulaires de facturation. Douze PDF contrôlés sur les deux modèles, avec téléchargement interne et client, les deux références, chaque référence seule et aucune référence. Positions verticales mesurées, absence de ligne résiduelle et aperçu visuel vérifiés. Les écritures commerciales de test ont été limitées aux copies isolées.
+
