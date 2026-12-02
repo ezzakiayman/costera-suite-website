@@ -774,3 +774,7 @@ Connexion SSH rétablie. Huit fichiers installés et vérifiés par SHA-256 apr�
 ## Widget Encaissements
 
 Le graphique des paiements dispose d’un conteneur dédié de hauteur comprise entre 210 et 280 px. Les vues initiale, hebdomadaire et mensuelle utilisent cette hauteur. Les traductions françaises du titre, des périodes et du lien vers le rapport ont été corrigées. Trois fichiers déployés après comparaison des empreintes et contrôle PHP. Neuf rendus Chrome sur données fictives à 390, 1157 et 1440 px ont mesuré 267 px pour une fenêtre de 890 px de haut. Aucun contrôle de données client en production. Dossier local : recovered-live/payment-chart.
+
+## TEST 08 — préparation locale du 2 décembre 2026
+
+Correctif candidat dans recovered-live/test08. Le formatage partagé cible les champs fiscaux clients reconnus par slug, et la création de facture intègre les valeurs dans son instantané. Les conversions vers un BL préparent une référence source structurée enregistrée à la création. Le modèle et les deux fiches la présentent. Le titre français du PDF a été corrigé. Neuf fichiers PHP passent le lint et sept contrôles avec données fictives passent. Les deux connexions au VPS ont expiré avant authentification. Aucun déploiement ni migration. Avant publication, vérifier les slugs réels, les modèles de reçu et leurs affectations, préparer la migration additive des espaces existants, contrôler les BL multiples et éditer les quatre PDF en recette depuis les deux rôles. Les vérifications locales portent sur les fonctions partagées, pas sur les PDF générés.
