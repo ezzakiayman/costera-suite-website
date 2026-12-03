@@ -809,3 +809,9 @@ Le formulaire de création et de modification propose un champ facultatif avec u
 
 En recette isolée, création, relecture, modification et effacement ont été testés sur les formulaires de facturation. Douze PDF contrôlés sur les deux modèles, avec téléchargement interne et client, les deux références, chaque référence seule et aucune référence. Positions verticales mesurées, absence de ligne résiduelle et aperçu visuel vérifiés. Les écritures commerciales de test ont été limitées aux copies isolées.
 
+
+## Conversion manuelle d’un devis en facture — 3 décembre 2026
+
+Le bouton ouvre le formulaire natif de création de facture prérempli avec les données du devis. Les anciens liens de conversion passent également par le formulaire. Le POST d’enregistrement crée la facture et rattache le devis dans une transaction avec verrou sur le devis. Un devis déjà facturé renvoie vers la facture existante. L’acceptation automatique depuis le portail client et l’enregistrement explicite en brouillon restent pris en charge.
+
+Déploiement de sept fichiers applicatifs partagés après sauvegarde et vérification des empreintes. Recette HTTP authentifiée sur données isolées : préremplissage et TVA, abandon et réouverture sans réservation du numéro, modification de ligne, d’échéance et de référence de commande, enregistrement avec référence source, renvoi du même formulaire sans doublon et sauvegarde en brouillon. La conversion automatique côté client a également été rejouée. Aucun document commercial de recette créé en production.
