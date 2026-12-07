@@ -819,3 +819,20 @@ Déploiement de sept fichiers applicatifs partagés après sauvegarde et vérifi
 ## Prototype V1.4.28 — poste de recette visuelle, 7 décembre 2026
 
 Le banc local recovered-live/ui-v1428/check-reference.ps1 compare les rendus du prototype propriétaire en utilisant Playwright et les navigateurs Chrome et Edge Windows installés. Vérification des empreintes des dix-neuf fichiers du manifeste. Exécution réussie sur six rubriques à 390, 430, 800, 801, 1024 et 1440 px, pour un total de 72 contrôles et douze captures. Volet déployé de 306 px dès 801 px et libellé commercial complet. Les résultats concernent la référence locale. Le raccordement au CRM de recette, les deux tenants fictifs et la recette métier de cette version restent à préparer. Aucun changement en production.
+
+## Suivi des lots V1.4.28
+
+Après chaque mise à jour, présenter les sept lots (0 à 6), leur état et le nombre de lots terminés, en cours et à démarrer. Cocher chaque sous-tâche terminée et vérifiée. Garder le lot ouvert tant que des éléments de son périmètre restent à livrer ou à vérifier.
+
+État au 7 décembre 2026 : 0/7 terminé, 1 en cours, 6 à démarrer.
+
+- [ ] Lot 0 — Préparation (en cours)
+  - [x] Lire le dossier propriétaire et vérifier les 19 empreintes du manifeste.
+  - [x] Préparer le banc visuel et enregistrer les 72 contrôles réussis et les 12 captures Chrome et Edge.
+  - [ ] Raccorder le CRM de recette, préparer deux tenants fictifs et leurs rôles, compléter la correspondance des 24 rubriques avec le backend.
+- [ ] Lot 1 — Navigation et devis vers facture (à démarrer pour la V1.4.28).
+- [ ] Lot 2 — Relation client.
+- [ ] Lot 3 — Vente et facturation.
+- [ ] Lot 4 — Gestion quotidienne.
+- [ ] Lot 5 — Tableau de bord, administration et portail client.
+- [ ] Lot 6 — Recette finale et mise en ligne.
