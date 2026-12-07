@@ -836,3 +836,8 @@ Après chaque mise à jour, présenter les sept lots (0 à 6), leur état et le 
 - [ ] Lot 4 — Gestion quotidienne.
 - [ ] Lot 5 — Tableau de bord, administration et portail client.
 - [ ] Lot 6 — Recette finale et mise en ligne.
+
+
+## V1.4.28 — lot 0 clôturé le 7 décembre 2026
+
+Suivi des sept lots après chaque mise à jour. Lot 0 coché, lots 1 à 6 à démarrer. Référence propriétaire vérifiée (19 empreintes), 72 contrôles visuels sur Chrome et Edge, 12 captures. CRM de recette 3.4.1 et module SaaS 0.4.1, isolés du trafic public. Deux tenants fictifs, chacun avec administrateur, commercial, comptabilité et contact portail. Huit connexions et huit écrans vérifiés via les formulaires natifs. Sauvegarde synthétique restaurée et comparée sur 355 tables. Cartographie des 24 rubriques (143 champs et 144 couples rubrique/action, actions sans objet comprises). Les routes documentées sur source ne constituent pas une validation des 98 parcours ni une intégration du prototype. Bons de livraison et Opportunités restent à activer dans le pack de recette de leurs lots. Aucun déploiement de production. Prochain lot : navigation et conversion devis vers facture. Rapport local : recovered-live/ui-v1428/lot0/RECETTE.md.
