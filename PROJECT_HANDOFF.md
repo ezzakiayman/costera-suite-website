@@ -893,3 +893,10 @@ Le formulaire natif a affiché l’aperçu sans créer de fiche. Un seul envoi d
 
 
 Préparation visuelle de Vente et facturation. Les 20 vues du comparateur Relation client ont été rouvertes dans Chrome. Les sept écrans commerciaux du prototype ont été capturés en 1440 × 880 et 390 × 844, sans débordement horizontal de page. Le menu Catalogue ouvre la page « Articles & services ». Les 28 cas TC-020 à TC-047 ont été extraits pour la recette métier. Ces captures montrent uniquement la référence. Intégration CRM du lot 3 en attente. La validation visuelle du lot 2 par le propriétaire reste ouverte. Aucune modification en production.
+
+
+## V1.4.28 · Lot 3 Vente et facturation · 8 décembre 2026
+
+Le propriétaire a validé le lot 2. Sur le banc isolé, les sept listes commerciales ont été raccordées et les 28 scénarios TC-020 à TC-047 vérifiés. Les comparaisons avec le prototype couvrent les sept écrans sur ordinateur et mobile. Les listes restent contenues dans la largeur de la page sur les 35 configurations testées. Les données, l’identité, la devise et les actions autorisées restent celles du tenant.
+
+Pour les bons de livraison, la recette a nécessité une attribution individuelle du module au tenant fictif. Le tenant témoin a conservé son refus d’accès et le forfait partagé est inchangé. La suppression d’un bon sans signature a été corrigée et retestée. La fenêtre de facture s’ouvre et se ferme sans écriture sur les deux formats. Les lots 0 à 2 sont validés par le propriétaire. Le lot 3 attend sa revue visuelle. Les lots 4 à 6 et la production ne sont pas engagés.
