@@ -851,3 +851,12 @@ Lot 0 validé par le propriétaire. Lot 1 en cours en recette isolée. Lots 2 à
 ## V1.4.28 — vérification visuelle après chaque mise à jour, 8 décembre 2026
 
 Pour toute livraison qui change une interface, joindre au rapport du lot et au compte rendu une comparaison en images de l’UI proposée et de l’UI réalisée en recette, côte à côte. Reprendre le même écran, le même état et la même taille de fenêtre. Couvrir ordinateur et mobile pour les interfaces responsives. Distinguer les points conformes, les écarts et les vues encore sans preuve. Une livraison sans changement visible est indiquée comme telle. Lot 1 : premières planches créées pour la navigation sur Devis. Largeur déployée conforme ; écarts ouverts sur la sélection de Devis, le regroupement et l’ordre des entrées, et le fond derrière le volet mobile. Éditeur de conversion à comparer. Lot 0 validé, lot 1 en cours, lots 2 à 6 à démarrer. Aucune modification en production.
+
+
+## V1.4.28 · lot 1 terminé en recette le 8 décembre 2026
+
+Lot 0 validé par le propriétaire. Lot 1 terminé techniquement sur la copie isolée. Les lots 2 à 6 restent à démarrer. Bilan de deux lots terminés sur sept et aucune mise en production.
+
+Le menu des tenants reprend les groupes et l’ordre de la maquette pour les destinations autorisées, signale la rubrique active et assombrit le fond sur mobile. Les comparaisons du menu et de l’éditeur sont disponibles localement en largeur ordinateur et mobile. Le CRM conserve le formulaire de facture en pleine page et la marque du tenant. Le profil de recette ne dispose pas de toutes les rubriques du prototype.
+
+Les 72 contrôles de navigation Chrome et Edge ont réussi sur six largeurs. Deux tenants fictifs ont servi à valider les données de conversion. Le parcours collaborateur vérifie le retour au même devis avec filtre et pagination, l’annulation des modifications d’adresse et la création d’une seule facture au clic sur Enregistrer. Sa réouverture et son attribution au collaborateur ont été contrôlées. Les droits temporaires de recette ont été retirés. La validation visuelle du propriétaire reste distincte de la recette technique.
