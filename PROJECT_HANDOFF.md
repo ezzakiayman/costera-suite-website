@@ -860,3 +860,12 @@ Lot 0 validé par le propriétaire. Lot 1 terminé techniquement sur la copie is
 Le menu des tenants reprend les groupes et l’ordre de la maquette pour les destinations autorisées, signale la rubrique active et assombrit le fond sur mobile. Les comparaisons du menu et de l’éditeur sont disponibles localement en largeur ordinateur et mobile. Le CRM conserve le formulaire de facture en pleine page et la marque du tenant. Le profil de recette ne dispose pas de toutes les rubriques du prototype.
 
 Les 72 contrôles de navigation Chrome et Edge ont réussi sur six largeurs. Deux tenants fictifs ont servi à valider les données de conversion. Le parcours collaborateur vérifie le retour au même devis avec filtre et pagination, l’annulation des modifications d’adresse et la création d’une seule facture au clic sur Enregistrer. Sa réouverture et son attribution au collaborateur ont été contrôlées. Les droits temporaires de recette ont été retirés. La validation visuelle du propriétaire reste distincte de la recette technique.
+
+
+## V1.4.28 · éditeur de facture en fenêtre, 8 décembre 2026
+
+Le choix visuel du propriétaire est implémenté dans la vue partagée des tenants en recette isolée. La facture s’ouvre dans un dialogue centré avec fond assombri, contenu défilant et actions visibles. Le client, les lignes, les taxes et la référence du devis restent fournis par le formulaire natif. Le fond conserve la navigation du tenant. La route de l’éditeur reste dédiée.
+
+Les comparaisons locales avec COSTERA.html couvrent 1440 × 880 et 390 × 844. Dix contrôles de conversion et huit contrôles de création et modification ordinaires ont réussi dans Chrome. La base confirme une seule facture du collaborateur au clic sur Enregistrer, avec les montants et le client attendus et sans doublon à la réouverture. La vue partagée a été contrôlée sur un second tenant fictif. Les droits provisoires ont été retirés.
+
+Deux lots terminés en recette sur sept. Le lot 0 est validé et la présentation du lot 1 est soumise au propriétaire. Les lots 2 à 6 n’ont pas commencé. Aucune modification en production.
