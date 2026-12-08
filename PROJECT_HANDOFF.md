@@ -900,3 +900,19 @@ Préparation visuelle de Vente et facturation. Les 20 vues du comparateur Relati
 Le propriétaire a validé le lot 2. Sur le banc isolé, les sept listes commerciales ont été raccordées et les 28 scénarios TC-020 à TC-047 vérifiés. Les comparaisons avec le prototype couvrent les sept écrans sur ordinateur et mobile. Les listes restent contenues dans la largeur de la page sur les 35 configurations testées. Les données, l’identité, la devise et les actions autorisées restent celles du tenant.
 
 Pour les bons de livraison, la recette a nécessité une attribution individuelle du module au tenant fictif. Le tenant témoin a conservé son refus d’accès et le forfait partagé est inchangé. La suppression d’un bon sans signature a été corrigée et retestée. La fenêtre de facture s’ouvre et se ferme sans écriture sur les deux formats. Les lots 0 à 2 sont validés par le propriétaire. Le lot 3 attend sa revue visuelle. Les lots 4 à 6 et la production ne sont pas engagés.
+
+
+## Costera v1.4.28 · Lot 4 · Calendrier en recette
+
+La route admin/utilities/calendar présente la vue Agenda du prototype avec le flux réel et les formulaires du CRM. Le parcours privé du propriétaire a été vérifié sur Atlas, de la création à la suppression, avec modification, annulation et contrôle de visibilité par un second profil. Les 33 contrôles navigateur couvrent le parcours, les dates, les filtres et les deux formats. Quatre fichiers installés vérifiés par empreinte. Aucun événement de test restant dans les deux tenants fictifs. Le titre et le début de la grille ont les mêmes coordonnées que la référence en 1440 × 880 et 390 × 844. Les types et rappels restent ceux du CRM. La revue visuelle du propriétaire reste ouverte. Aucun déploiement en production. Rapport local dans recovered-live/ui-v1428/lot4/calendrier/BILAN.md. Aucune conclusion sur le reste du lot 4.
+
+
+## V1.4.28 · Lot 4 Gestion quotidienne · 8 décembre 2026
+
+Le propriétaire a validé le lot 3. Le lot 4 a été intégré dans la copie de recette. Les 24 scénarios TC-048 à TC-071 ont été vérifiés dans les six rubriques métier. L’Agenda a fait l’objet de 33 contrôles supplémentaires. La maquette et le CRM ont été capturés pour les sept écrans en 1440 × 880 et 390 × 844. Les 35 combinaisons de largeur et de rubrique n’ont présenté aucun débordement horizontal de page. Le nom et la devise du tenant ainsi que les droits du profil restent ceux de l’application. Les écarts visuels sont documentés. Le tableau Abonnements mobile commence plus haut quand le montant réel tient sur une ligne.
+
+Les parcours couvrent la consultation, l’édition persistante, l’annulation et la confirmation de suppression, avec contrôle des témoins et des droits. La recette Abonnements utilise des brouillons locaux et un catalogue Stripe de test en lecture seule. La relecture a lieu dans le CRM ordinaire. Aucun encaissement externe n’a été testé. Le commercial a pu ouvrir un projet attribué sans pouvoir le modifier ni le supprimer, et son attribution temporaire a été restaurée. Le CSV Support a été relu et comparé à la liste autorisée. Les preuves et les comparaisons sont conservées localement dans recovered-live/ui-v1428/lot4/RECETTE.md et comparaison/index.html.
+
+Sur Dépenses, le dépôt d’un justificatif retournait HTTP 500 en recette. Après rétablissement de l’initialisation native du stockage du tenant, un véritable dépôt multipart a réussi. Le document téléchargé est identique à l’original et seule la copie du tenant déposant contient une pièce. Les protections de lecture et de dépôt gardent des droits distincts.
+
+Les lots 0 à 3 sont validés par le propriétaire. Les scénarios du lot 4 sont cochés et sa validation visuelle par le propriétaire reste ouverte. Les lots 5 et 6 ne sont pas engagés. Aucun déploiement en production.
