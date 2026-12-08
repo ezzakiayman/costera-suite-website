@@ -890,3 +890,6 @@ Contrôle complémentaire de l’import des prospects. Dans le tenant fictif, le
 Le forfait fictif partagé du banc isolé ne définissait aucun quota de stockage. Le CRM le lisait comme 0 octet. Le supplément de stockage individuel du tenant testé a été réglé à 16 Mio. Le forfait partagé, le tenant témoin et la production restent inchangés. Le contrôle natif accepte le petit fichier et refuse un dépassement d’un octet.
 
 Le formulaire natif a affiché l’aperçu sans créer de fiche. Un seul envoi définitif a créé un seul prospect fictif. Sa fiche a été rouverte après rechargement et le tenant témoin ne contient aucune copie. Le blocage fonctionnel de l’import est levé en recette. Lots 0 et 1 validés, lot 2 en attente de validation visuelle du propriétaire, lots 3 à 6 non démarrés.
+
+
+Préparation visuelle de Vente et facturation. Les 20 vues du comparateur Relation client ont été rouvertes dans Chrome. Les sept écrans commerciaux du prototype ont été capturés en 1440 × 880 et 390 × 844, sans débordement horizontal de page. Le menu Catalogue ouvre la page « Articles & services ». Les 28 cas TC-020 à TC-047 ont été extraits pour la recette métier. Ces captures montrent uniquement la référence. Intégration CRM du lot 3 en attente. La validation visuelle du lot 2 par le propriétaire reste ouverte. Aucune modification en production.
