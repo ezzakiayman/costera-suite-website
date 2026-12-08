@@ -916,3 +916,14 @@ Les parcours couvrent la consultation, l’édition persistante, l’annulation 
 Sur Dépenses, le dépôt d’un justificatif retournait HTTP 500 en recette. Après rétablissement de l’initialisation native du stockage du tenant, un véritable dépôt multipart a réussi. Le document téléchargé est identique à l’original et seule la copie du tenant déposant contient une pièce. Les protections de lecture et de dépôt gardent des droits distincts.
 
 Les lots 0 à 3 sont validés par le propriétaire. Les scénarios du lot 4 sont cochés et sa validation visuelle par le propriétaire reste ouverte. Les lots 5 et 6 ne sont pas engagés. Aucun déploiement en production.
+
+
+## V1.4.28 · Lot 5 Tableau de bord, administration et portail client · 8 décembre 2026
+
+Le propriétaire a validé le lot 4. Les six écrans du lot 5 ont été intégrés sur la copie de recette. Les treize cas TC-001 à TC-003 et TC-072 à TC-081 sont vérifiés, ainsi que l’invitation TC-097 sans mot de passe en clair. Le transport externe de l’invitation est resté désactivé. Le modèle désactivé sur le tenant de recette a été activé pour le contrôle, puis rétabli. Le formulaire indique cette condition. La configuration de production n’a pas été inspectée. Les 32 contrôles du portail client authentifié couvrent les parcours et droits des contacts fictifs. Le rapport natif des factures et ses filtres ont été exercés, et les données d’export rapprochées sur les deux tenants de recette.
+
+Les huit indicateurs du tableau de bord ont été vérifiés sur trois périodes. Les étapes métier de démarrage sont distinctes des consultations de tutoriels. La fixture serveur de fin de configuration confirme le masquage du panneau à cinq étapes réelles sur cinq. Les paramètres reprennent l’indication de la sous-rubrique active. Un seul groupe Administration est visible sur les huit routes de contrôle. Les 14 tutoriels de l’Academy fonctionnent avec le droit natif de consultation du centre d’aide. Les médias annoncés à venir dans le prototype ne sont pas livrés.
+
+Le portail conserve l’en-tête client et les droits du contact. Les 12 comparaisons en 1440 × 880 et 390 × 844 sont disponibles localement dans recovered-live/ui-v1428/lot5/comparaison/index.html. Trente combinaisons écran et largeur ont été contrôlées sans débordement horizontal. Le bilan et les preuves sont référencés dans recovered-live/ui-v1428/lot5/RECETTE.md. Aucun fichier de preuve privé n’est publié.
+
+Les lots 0 à 4 sont validés par le propriétaire. Le lot 5 est terminé en recette et attend sa validation visuelle. Le lot 6 et la mise en production restent à engager.
