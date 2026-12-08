@@ -883,3 +883,10 @@ Le propriétaire a demandé d’utiliser COSTERA.html comme référence de mise 
 La barre supérieure, le fil d’Ariane, les titres, les actions et les indicateurs de Relation client ont été repris en recette isolée. Les quatre listes totalisent 38 repères conformes à un pixel près sur les formats 390 et 1440 px. Les 92 vérifications de mise en page et de navigation passent sur onze largeurs entre 320 et 1440 px. Le dossier de recette contient dix comparaisons de cinq écrans, leur version précédente et une galerie locale. Le tenant garde son identité, ses actions et ses droits. L’export des opportunités est disponible en CSV. Aucun changement en production. Lots 0 et 1 validés, lot 2 en attente de validation visuelle, lots 3 à 6 non démarrés.
 
 Contrôle complémentaire de l’import des prospects. Dans le tenant fictif, le formulaire explique l’absence de statut de qualification et présélectionne le statut admissible unique. La simulation dans le CRM reste bloquée par son alerte de stockage insuffisant. Aucune ligne importée. Le test unitaire a lu la ligne CSV. Ce parcours reste ouvert et ne fait pas partie des seize cas initiaux.
+
+
+## Lot 2 · Import CSV des prospects · 8 décembre 2026
+
+Le forfait fictif partagé du banc isolé ne définissait aucun quota de stockage. Le CRM le lisait comme 0 octet. Le supplément de stockage individuel du tenant testé a été réglé à 16 Mio. Le forfait partagé, le tenant témoin et la production restent inchangés. Le contrôle natif accepte le petit fichier et refuse un dépassement d’un octet.
+
+Le formulaire natif a affiché l’aperçu sans créer de fiche. Un seul envoi définitif a créé un seul prospect fictif. Sa fiche a été rouverte après rechargement et le tenant témoin ne contient aucune copie. Le blocage fonctionnel de l’import est levé en recette. Lots 0 et 1 validés, lot 2 en attente de validation visuelle du propriétaire, lots 3 à 6 non démarrés.
