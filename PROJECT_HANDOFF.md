@@ -869,3 +869,9 @@ Le choix visuel du propriétaire est implémenté dans la vue partagée des tena
 Les comparaisons locales avec COSTERA.html couvrent 1440 × 880 et 390 × 844. Dix contrôles de conversion et huit contrôles de création et modification ordinaires ont réussi dans Chrome. La base confirme une seule facture du collaborateur au clic sur Enregistrer, avec les montants et le client attendus et sans doublon à la réouverture. La vue partagée a été contrôlée sur un second tenant fictif. Les droits provisoires ont été retirés.
 
 Deux lots terminés en recette sur sept. Le lot 0 est validé et la présentation du lot 1 est soumise au propriétaire. Les lots 2 à 6 n’ont pas commencé. Aucune modification en production.
+
+## V1.4.28 · Relation client · 8 décembre 2026
+
+Le propriétaire a validé le lot 1, y compris la fenêtre de facture. Le lot 2 est terminé en recette isolée, en attente de validation visuelle. Les seize scénarios TC-004 à TC-019 ont réussi pour les prospects, clients, contacts et opportunités. L’œil consulte la fiche, le menu propose les actions autorisées, les formulaires préremplis conservent les modifications au rechargement et la suppression passe par une confirmation. Le Kanban et la liste des opportunités se consultent séparément.
+
+Les 52 contrôles Chrome d’affichage, de rubrique active et de volet mobile ont réussi sur six largeurs. Dix comparaisons locales couvrent cinq écrans en 1440 × 880 et 390 × 844. Les formulaires métier et la marque du tenant sont conservés. Seules des données fictives ont été utilisées. Avant diffusion, prévoir le champ de relance des prospects dans les tenants concernés et vérifier l’activation du module Opportunités selon le pack. Aucun déploiement en production. Trois lots terminés en recette sur sept, dont deux validés par le propriétaire. Lots 3 à 6 non démarrés.
