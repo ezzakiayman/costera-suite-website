@@ -934,3 +934,10 @@ Les lots 0 à 4 sont validés par le propriétaire. Le lot 5 est terminé en rec
 Le propriétaire a validé le lot 5. La recette isolée a examiné les 98 scenarios du propriétaire. 97 sont validés et 1 restent ouverts. Cas ouverts — TC-096. TC-096 (P0) produit des totaux nominaux conformes, mais le recalcul indépendant du HT et du TTC à la sauvegarde reste à valider. L'en-tête des PDF a été corrigé puis retesté en recette. Le sélecteur Google Drive non configuré a été désactivé sur le tenant de recette utilisé pour les éditions.
 
 Les 52 comparaisons avec COSTERA.html couvrent 26 écrans à 1440 et 390 pixels. Les 104 contrôles de la galerie, les 25 contrôles du portail authentifié et la restauration de la base et des fichiers sur une copie jetable ont réussi. Les contrôles physiques iPhone, iPad et Android et les validations de navigateurs non confirmées restent dans la matrice de recette. L'état détaillé est consigné dans recovered-live/ui-v1428/lot6/RECETTE.md. Aucun déploiement en production pour ce lot.
+
+
+## V1.4.28 · Reprise TC-096 · 9 décembre 2026
+
+Le diagnostic en lecture seule de la recette isolée a confirmé les deux calculs de TVA et leur point d'appel. Un candidat local basé sur le fichier mesuré du banc partage le calcul de la TVA, du HT, de la remise et du TTC entre la prévisualisation et les écritures simulées de devis et de facture. Il applique l'arrondi à la ligne déjà utilisé par l'éditeur. Les 12 tests PHP passent, y compris le rejet en calcul d'une remise fixe avant taxe sur un sous-total nul.
+
+TC-096 reste ouvert. Le candidat doit être raccordé à une validation avant écriture, puis rejoué avec les formulaires, PDF et conversions. Le recalcul actuel intervient après la création de l'en-tête de facture et la mise à jour du statut. Le candidat demeure local. Détails dans recovered-live/ui-v1428/lot6/chaines/p0/REPRISE.md.
