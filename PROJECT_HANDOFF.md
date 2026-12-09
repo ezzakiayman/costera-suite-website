@@ -972,3 +972,10 @@ Le propriétaire a confirmé le déploiement général. Le nouveau relevé en le
 ## V1.4.28 · Assemblage du paquet candidat · 9 décembre 2026
 
 Un paquet candidat de 159 fichiers a été assemblé dans le répertoire privé de recette. Les 118 vérifications de syntaxe PHP passent. Le paquet préserve les routes actuelles et conserve les bibliothèques de production de l’e-mail et de la signature PDF. Le fichier des hooks combine les langues prises en charge avec le journal des suppressions. Le contrôleur de test reste exclu. Le paquet assemblé doit encore être vérifié dans un environnement utilisant cette combinaison. Les essais physiques du dossier de recette restent à confirmer. Aucune modification de production. Voir recovered-live/ui-v1428/lot6/DEPLOIEMENT_GENERAL.md.
+
+
+## V1.4.28 · Publication générale · 9 décembre 2026
+
+Le propriétaire a autorisé la bascule générale. Le paquet final a réussi huit contrôles de connexion et d’accès aux écrans dans le clone isolé sur deux tenants fictifs. Les 159 fichiers du paquet ont été publiés sur le CRM partagé après sauvegarde du code concerné et de la base CRM principale. Les 159 empreintes serveur concordent. Les ressources publiques CSS et JavaScript de la nouvelle interface correspondent au paquet. L’accueil et les connexions administrateur et client sur Costera et BiiA ont passé le contrôle HTTP après publication.
+
+La configuration de langues, les routes et bibliothèques d’e-mail et de signature PDF conservées de production restent en place. Aucun document de test n’a été créé en production. Les essais physiques iPhone et Android restent non exécutés. Les relevés privés figurent dans recovered-live/ui-v1428/lot6/DEPLOIEMENT_GENERAL.md.
