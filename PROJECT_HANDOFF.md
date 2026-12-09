@@ -962,3 +962,8 @@ Les 98 scénarios restent cochés. Les essais physiques Safari iPhone et Chrome 
 Le rapprochement des 128 écarts initialement sans correspondance a reconnu 115 contenus locaux et 7 empreintes dans les journaux d’installation. Les 6 écarts restants ont été inspectés en lecture seule. Trois bibliothèques d’e-mail de production contiennent le modèle français, la mise en page et les images intégrées de Costera qui seraient perdus par copie directe de la recette. Deux vues comportent des ajouts tenant et la signature PDF doit encore être rapprochée. Dossier local recovered-live/ui-v1428/lot6/DEPLOIEMENT_GENERAL.md.
 
 La confirmation du propriétaire autorise la préparation du déploiement. Le paquet final, sa revue et les preuves des essais physiques restent en attente. Aucune modification de production.
+
+
+## V1.4.28 · Vérification du paquet général · 9 décembre 2026
+
+Le propriétaire a confirmé le déploiement général. Le nouveau relevé en lecture seule confirme les 163 empreintes du comparatif. Il distingue 158 chemins candidats, quatre fichiers de production à conserver et un contrôleur de recette à exclure. Les hooks actuels du CRM de production enregistrent les langues prises en charge. Ceux de la recette enregistrent le journal de suppression ajouté au lot 6. Les routes diffèrent aussi. La livraison doit intégrer les ajouts dans la configuration de production, puis vérifier le paquet combiné avant bascule. Aucune modification en production.
