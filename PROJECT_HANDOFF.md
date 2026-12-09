@@ -927,3 +927,10 @@ Les huit indicateurs du tableau de bord ont été vérifiés sur trois périodes
 Le portail conserve l’en-tête client et les droits du contact. Les 12 comparaisons en 1440 × 880 et 390 × 844 sont disponibles localement dans recovered-live/ui-v1428/lot5/comparaison/index.html. Trente combinaisons écran et largeur ont été contrôlées sans débordement horizontal. Le bilan et les preuves sont référencés dans recovered-live/ui-v1428/lot5/RECETTE.md. Aucun fichier de preuve privé n’est publié.
 
 Les lots 0 à 4 sont validés par le propriétaire. Le lot 5 est terminé en recette et attend sa validation visuelle. Le lot 6 et la mise en production restent à engager.
+
+
+## V1.4.28 · Lot 6 Recette finale · 9 décembre 2026
+
+Le propriétaire a validé le lot 5. La recette isolée a examiné les 98 scenarios du propriétaire. 97 sont validés et 1 restent ouverts. Cas ouverts — TC-096. TC-096 (P0) produit des totaux nominaux conformes, mais le recalcul indépendant du HT et du TTC à la sauvegarde reste à valider. L'en-tête des PDF a été corrigé puis retesté en recette. Le sélecteur Google Drive non configuré a été désactivé sur le tenant de recette utilisé pour les éditions.
+
+Les 52 comparaisons avec COSTERA.html couvrent 26 écrans à 1440 et 390 pixels. Les 104 contrôles de la galerie, les 25 contrôles du portail authentifié et la restauration de la base et des fichiers sur une copie jetable ont réussi. Les contrôles physiques iPhone, iPad et Android et les validations de navigateurs non confirmées restent dans la matrice de recette. L'état détaillé est consigné dans recovered-live/ui-v1428/lot6/RECETTE.md. Aucun déploiement en production pour ce lot.
