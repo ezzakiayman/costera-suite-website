@@ -941,3 +941,10 @@ Les 52 comparaisons avec COSTERA.html couvrent 26 écrans à 1440 et 390 pixels.
 Le diagnostic en lecture seule de la recette isolée a confirmé les deux calculs de TVA et leur point d'appel. Un candidat local basé sur le fichier mesuré du banc partage le calcul de la TVA, du HT, de la remise et du TTC entre la prévisualisation et les écritures simulées de devis et de facture. Il applique l'arrondi à la ligne déjà utilisé par l'éditeur. Les 12 tests PHP passent, y compris le rejet en calcul d'une remise fixe avant taxe sur un sous-total nul.
 
 TC-096 reste ouvert. Le candidat doit être raccordé à une validation avant écriture, puis rejoué avec les formulaires, PDF et conversions. Le recalcul actuel intervient après la création de l'en-tête de facture et la mise à jour du statut. Le candidat demeure local. Détails dans recovered-live/ui-v1428/lot6/chaines/p0/REPRISE.md.
+
+
+## V1.4.28 · TC-096 vérifié en recette · 9 décembre 2026
+
+Le correctif a été installé sur la recette isolée après sauvegarde et vérification de la syntaxe PHP. Les devis et factures recalculent leurs totaux à partir des lignes et taxes enregistrées dans une transaction. Une remise fixe avant TVA sur un sous-total nul annule l’écriture et la numérotation. Le traitement conserve l’arrondi à la ligne de l’éditeur. Le montant arrondi est vérifié en base sur quatre pièces et dans les PDF de devis et facture.
+
+Le rejeu couvre la création, la modification, les deux rejets de remise, les conversions de devis, les règlements et l’avoir. TC-096 est coché et la matrice atteint 98 sur 98 en recette. Les cas spécialisés de fusion, récurrence et conversions d’options n’ont pas été rejoués sur cette version. Les appareils de la matrice restent à vérifier. Les preuves sont dans recovered-live/ui-v1428/lot6/chaines/p0/VALIDATION.md. La production reste en attente.
