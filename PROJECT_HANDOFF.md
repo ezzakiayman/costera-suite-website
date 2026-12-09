@@ -955,3 +955,10 @@ Le rejeu couvre la création, la modification, les deux rejets de remise, les co
 Le propriétaire a demandé le déploiement général. Le relevé en lecture seule compare le code de production et celui du banc isolé. Il retrouve 69 divergences et 94 chemins présents uniquement en recette dans le périmètre étudié. Trente empreintes correspondent aux fichiers locaux de livraison, quatre au correctif TC-096 et un contrôleur est explicitement réservé à la recette. Il reste 128 écarts à rapprocher des sources et des installateurs avant de produire le paquet de livraison. La copie de recette ne constitue pas un paquet installable.
 
 Les 98 scénarios restent cochés. Les essais physiques Safari iPhone et Chrome Android exigés par le dossier propriétaire ne disposent pas encore de résultats enregistrés. Le contrôle et les empreintes sont consignés localement dans recovered-live/ui-v1428/lot6/DEPLOIEMENT_GENERAL.md. Aucune bascule ou modification de production n’a été effectuée.
+
+
+## V1.4.28 · Rapprochement avant déploiement général · 9 décembre 2026
+
+Le rapprochement des 128 écarts initialement sans correspondance a reconnu 115 contenus locaux et 7 empreintes dans les journaux d’installation. Les 6 écarts restants ont été inspectés en lecture seule. Trois bibliothèques d’e-mail de production contiennent le modèle français, la mise en page et les images intégrées de Costera qui seraient perdus par copie directe de la recette. Deux vues comportent des ajouts tenant et la signature PDF doit encore être rapprochée. Dossier local recovered-live/ui-v1428/lot6/DEPLOIEMENT_GENERAL.md.
+
+La confirmation du propriétaire autorise la préparation du déploiement. Le paquet final, sa revue et les preuves des essais physiques restent en attente. Aucune modification de production.
