@@ -948,3 +948,10 @@ TC-096 reste ouvert. Le candidat doit être raccordé à une validation avant é
 Le correctif a été installé sur la recette isolée après sauvegarde et vérification de la syntaxe PHP. Les devis et factures recalculent leurs totaux à partir des lignes et taxes enregistrées dans une transaction. Une remise fixe avant TVA sur un sous-total nul annule l’écriture et la numérotation. Le traitement conserve l’arrondi à la ligne de l’éditeur. Le montant arrondi est vérifié en base sur quatre pièces et dans les PDF de devis et facture.
 
 Le rejeu couvre la création, la modification, les deux rejets de remise, les conversions de devis, les règlements et l’avoir. TC-096 est coché et la matrice atteint 98 sur 98 en recette. Les cas spécialisés de fusion, récurrence et conversions d’options n’ont pas été rejoués sur cette version. Les appareils de la matrice restent à vérifier. Les preuves sont dans recovered-live/ui-v1428/lot6/chaines/p0/VALIDATION.md. La production reste en attente.
+
+
+## V1.4.28 · Contrôle avant déploiement général · 9 décembre 2026
+
+Le propriétaire a demandé le déploiement général. Le relevé en lecture seule compare le code de production et celui du banc isolé. Il retrouve 69 divergences et 94 chemins présents uniquement en recette dans le périmètre étudié. Trente empreintes correspondent aux fichiers locaux de livraison, quatre au correctif TC-096 et un contrôleur est explicitement réservé à la recette. Il reste 128 écarts à rapprocher des sources et des installateurs avant de produire le paquet de livraison. La copie de recette ne constitue pas un paquet installable.
+
+Les 98 scénarios restent cochés. Les essais physiques Safari iPhone et Chrome Android exigés par le dossier propriétaire ne disposent pas encore de résultats enregistrés. Le contrôle et les empreintes sont consignés localement dans recovered-live/ui-v1428/lot6/DEPLOIEMENT_GENERAL.md. Aucune bascule ou modification de production n’a été effectuée.
