@@ -979,3 +979,8 @@ Un paquet candidat de 159 fichiers a été assemblé dans le répertoire privé 
 Le propriétaire a autorisé la bascule générale. Le paquet final a réussi huit contrôles de connexion et d’accès aux écrans dans le clone isolé sur deux tenants fictifs. Les 159 fichiers du paquet ont été publiés sur le CRM partagé après sauvegarde du code concerné et de la base CRM principale. Les 159 empreintes serveur concordent. Les ressources publiques CSS et JavaScript de la nouvelle interface correspondent au paquet. L’accueil et les connexions administrateur et client sur Costera et BiiA ont passé le contrôle HTTP après publication.
 
 La configuration de langues, les routes et bibliothèques d’e-mail et de signature PDF conservées de production restent en place. Aucun document de test n’a été créé en production. Les essais physiques iPhone et Android restent non exécutés. Les relevés privés figurent dans recovered-live/ui-v1428/lot6/DEPLOIEMENT_GENERAL.md.
+
+
+## Comparaison visuelle du 14 décembre 2026
+
+Le rapport local lot6/comparaison/audit.html annote 26 écrans aux largeurs 1440 et 390 px. Les 104 empreintes des images sources concordent et les 104 contrôles Chrome de la galerie ont réussi. Les 41 ressources CSS et JS Costera publiques de l’inventaire concordent avec la livraison. Priorités à examiner : widgets sous la ligne de flottaison, origine du document dans la fenêtre de facture et accès aux listes sur téléphone. Les images proviennent de la recette. Le rendu connecté actuel en production et les appareils physiques restent à vérifier. Aucun changement du CRM.
