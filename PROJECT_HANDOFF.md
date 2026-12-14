@@ -984,3 +984,10 @@ La configuration de langues, les routes et bibliothèques d’e-mail et de signa
 ## Comparaison visuelle du 14 décembre 2026
 
 Le rapport local lot6/comparaison/audit.html annote 26 écrans aux largeurs 1440 et 390 px. Les 104 empreintes des images sources concordent et les 104 contrôles Chrome de la galerie ont réussi. Les 41 ressources CSS et JS Costera publiques de l’inventaire concordent avec la livraison. Priorités à examiner : widgets sous la ligne de flottaison, origine du document dans la fenêtre de facture et accès aux listes sur téléphone. Les images proviennent de la recette. Le rendu connecté actuel en production et les appareils physiques restent à vérifier. Aucun changement du CRM.
+
+
+## Lot A · Tableau de bord · 14 décembre 2026
+
+Première itération installée en recette isolée uniquement. Le service MariaDB du laboratoire a été relancé sans réinitialisation. La vue tenant du tableau de bord regroupe les documents en onglets, replie le guide sur petit écran, ajoute un pipeline pour les profils autorisés et propose le masquage et le déplacement des widgets dans ce navigateur. Des répartitions horizontales complètent les graphiques natifs.
+
+Sur Atlas, Chrome a vérifié les profils administrateur et commercial, les onglets disponibles, le changement de période, le masquage, la réorganisation, la persistance après rechargement et la réinitialisation. Comparaisons locales maquette, avant et après dans recovered-live/ui-v1428/lotA/index.html. Le dossier lotA contient les sources et la vue assemblée. Repartir de la vue de recette actuelle pour la suite. La validation visuelle, le contrôle sur un second tenant, les appareils physiques et le déploiement restent ouverts. Aucune modification de production.
