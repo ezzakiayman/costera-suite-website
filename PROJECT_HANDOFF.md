@@ -1026,3 +1026,10 @@ Les essais Chrome couvrent 37 ouvertures d’écran sur Atlas et Cèdre à cinq 
 Lot D validé par le propriétaire. Le lot E est installé en recette. Le portail reprend les cartes de services, les statuts de documents et les panneaux de COSTERA.html dans la navigation des contacts. Les deux thèmes utilisent toujours le moteur de logo du tenant. Les listes de devis et factures défilent à l’intérieur de la page sur mobile.
 
 Les 43 contrôles ont réussi dans Chrome sur Atlas et Cèdre. Les tests vérifient les deux logos fictifs distincts, la conservation de leurs proportions, le repli sur le nom sans image, les permissions du contact, le refus d’accès aux devis pour le profil facturation, les listes, le profil, l’assistance et le menu mobile. Le thème Costera Suite a également été vérifié sur Cèdre, puis le thème initial de ce tenant a été rétabli. Les logos de test et leur desserte HTTP sont bornés au laboratoire isolé. Les comparaisons et les tests cochés sont dans recovered-live/ui-v1428/lotE/index.html. Le lot reste en recette pour validation visuelle. Les tailles mobiles sont simulées.
+
+
+## Lot F · Audit final avant mise en production · 14 décembre 2026
+
+Lot E validé par le propriétaire. Les lots A à E assemblés ont réussi 351 contrôles en recette sur Atlas et Cèdre, incluant les parcours du tableau de bord à l’éditeur de facture, les conversions en base sur des devis fictifs et le portail avec ses droits client. Les tests navigateur couvrent Chrome de 320 à 1440 px et les comparaisons avec COSTERA.html sont disponibles à 1440 et 390 px.
+
+Le rejeu a trouvé puis corrigé la reconstruction du résumé des quotas quand un widget masqué est réaffiché après avoir quitté le tableau de bord. Le cas est couvert sur les deux tenants. Les 19 empreintes du candidat, y compris le menu du lot B intégré aux ressources du lot D, concordent avant et après le rejeu. Rapport et planches dans recovered-live/ui-v1428/lotF/index.html. Les appareils physiques restent à vérifier. Audit terminé en recette, publication applicative en production encore à autoriser.
