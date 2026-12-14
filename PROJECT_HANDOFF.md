@@ -1012,3 +1012,10 @@ Les 22 contrôles Chrome ont réussi pour les administrateurs d’Atlas et Cèdr
 Lot B validé par le propriétaire. Le lot C est installé en recette. L’éditeur de facture ouvre la numérotation et la récurrence en tête, puis présente le client, le devis d’origine et les dates. Le lien vers les devis réutilise la liste autorisée et la conversion native. La référence de commande reste facultative avec son aide. Les formulaires de devis et d’avoir reprennent les blocs principaux de la maquette dans leurs pages CRM. Le lot n’introduit aucun changement des règles de numérotation, de taxe ou de conversion.
 
 La recette compte 32 contrôles Chrome à 1440 et 390 px sur Atlas et Cèdre et 18 contrôles de conversion par HTTP et lecture de la base isolée. Sur les deux tenants, une conversion fictive a créé une seule facture avec le client, les lignes, la TVA et les montants du devis. Le lien vers le devis et la référence de commande sont conservés. L’ouverture, l’annulation et la réouverture ne créent pas de facture supplémentaire. Les captures et la liste des vérifications sont dans recovered-live/ui-v1428/lotC/index.html. La taille mobile est simulée. Lot C prêt pour validation en recette.
+
+
+## Lot D · Responsive · 14 décembre 2026
+
+Lot C validé par le propriétaire. Le lot D est installé en recette. Les tableaux larges conservent leurs colonnes dans une zone de défilement accessible au clavier. Sur petit écran, la consigne de défilement s’affiche lorsque nécessaire, les actions restent visibles sans survol et un raccourci mène aux listes profondes. Les indicateurs sont plus compacts et les filtres de règlements sont en grille.
+
+Les essais Chrome couvrent 37 ouvertures d’écran sur Atlas et Cèdre à cinq largeurs, de 320 à 1440 px. Les bons de livraison ont été contrôlés sur Atlas et leur refus d’accès sur Cèdre correspond aux droits de cet abonnement. Six interactions ciblées ont aussi réussi sur Atlas. La galerie avec les tests cochés est dans recovered-live/ui-v1428/lotD/index.html. Les tailles mobiles et tablette sont simulées. Le lot D reste en recette pour validation.
