@@ -1019,3 +1019,10 @@ La recette compte 32 contrôles Chrome à 1440 et 390 px sur Atlas et Cèdre et 
 Lot C validé par le propriétaire. Le lot D est installé en recette. Les tableaux larges conservent leurs colonnes dans une zone de défilement accessible au clavier. Sur petit écran, la consigne de défilement s’affiche lorsque nécessaire, les actions restent visibles sans survol et un raccourci mène aux listes profondes. Les indicateurs sont plus compacts et les filtres de règlements sont en grille.
 
 Les essais Chrome couvrent 37 ouvertures d’écran sur Atlas et Cèdre à cinq largeurs, de 320 à 1440 px. Les bons de livraison ont été contrôlés sur Atlas et leur refus d’accès sur Cèdre correspond aux droits de cet abonnement. Six interactions ciblées ont aussi réussi sur Atlas. La galerie avec les tests cochés est dans recovered-live/ui-v1428/lotD/index.html. Les tailles mobiles et tablette sont simulées. Le lot D reste en recette pour validation.
+
+
+## Lot E · Portail client · 14 décembre 2026
+
+Lot D validé par le propriétaire. Le lot E est installé en recette. Le portail reprend les cartes de services, les statuts de documents et les panneaux de COSTERA.html dans la navigation des contacts. Les deux thèmes utilisent toujours le moteur de logo du tenant. Les listes de devis et factures défilent à l’intérieur de la page sur mobile.
+
+Les 43 contrôles ont réussi dans Chrome sur Atlas et Cèdre. Les tests vérifient les deux logos fictifs distincts, la conservation de leurs proportions, le repli sur le nom sans image, les permissions du contact, le refus d’accès aux devis pour le profil facturation, les listes, le profil, l’assistance et le menu mobile. Le thème Costera Suite a également été vérifié sur Cèdre, puis le thème initial de ce tenant a été rétabli. Les logos de test et leur desserte HTTP sont bornés au laboratoire isolé. Les comparaisons et les tests cochés sont dans recovered-live/ui-v1428/lotE/index.html. Le lot reste en recette pour validation visuelle. Les tailles mobiles sont simulées.
