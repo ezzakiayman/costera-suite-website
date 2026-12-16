@@ -1092,3 +1092,10 @@ La livraison profil-admin succède à navigation-cal. Modèle COSTERA.html conse
 Bouton bleu de création rapide retiré de la barre des tenants. Actions rapides et nouvel événement conservés dans le tableau de bord. Menus du profil (en haut et dans la barre latérale), notifications, compteur, Todo, annonces et aide contextualisée sur les vues de navigation Costera. Paramètres conserve le lien direct. Le tableau de bord reprend la disposition de la maquette avec données et autorisations réelles, notice d’essai conditionnelle, autres statuts et widgets complémentaires dépliables. Les réglages personnalisés et le logo propre à chaque espace restent applicables.
 
 Contrôles sur Atlas et Cèdre à 1440 et 390 px avec émulation tactile, contrôles de largeur de 320 à 1920 px, fenêtres, fermeture clavier, raccourcis, personnalisation, filtres, agenda et retour au profil depuis les factures. Comparatif local de 38 captures dans recovered-live/ui-v1428/profil-admin/Comparaison-dashboard.html. Aucun envoi, démarrage de compteur, changement de langue, suppression ni déconnexion testé de bout en bout. Pages de connexion en production vérifiées HTTP 200. Rendu authentifié contrôlé en recette uniquement.
+
+
+## Analyse des quatre fenêtres de navigation · 16 décembre 2026
+
+Maquette COSTERA.html (SHA-256 6f6422bb7dee) testée hors ligne en 1440 et 390 px. Notifications, Compteur des tâches, Mes Todo et Exprimez-vous s’ouvrent sur 342 px et se ferment par la croix, Échap et clic extérieur. Le quatrième bouton ouvre le formulaire d’annonce. Fermer efface le brouillon dans la maquette et Publier simule uniquement l’envoi. Le CRM charge les départements réels, vise tous les départements par défaut et propose le fil d’actualité à la place de l’avis technique. Toute vérification de la diffusion réelle reste à faire en environnement isolé.
+
+Comparaison locale dans recovered-live/ui-v1428/profil-admin/Comparaison-4-fenetres.html, essais de référence dans audit-4.cjs et audit-4.json. Les captures CRM proviennent de la recette précédente. Analyse seule, aucune annonce envoyée, aucun changement applicatif ni déploiement.
