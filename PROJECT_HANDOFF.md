@@ -1067,3 +1067,10 @@ Le tableau de bord Costera des tenants conserve FullCalendar, le flux natif, les
 Une seule vue PHP publiée après sauvegarde, application/views/admin/dashboard/dashboard.php, empreinte abrégée e6143f3228eb. Contrôles de production sur le fichier et deux routes publiques. En recette sur Atlas et Cèdre, vérification du mois à 1 440, 390 et 320 px, des commandes de navigation, des filtres, des vues semaine et jour, du rechargement, du formulaire natif et de sa fermeture à 1 440 et 390 px. En simulation tactile à 390 px, vérification du détail de journée, du toucher sur la date et du raccourci. Aucun enregistrement soumis. Les comptes privés de production et les appareils physiques restent hors test.
 
 La référence historique COSTERA_V1_4_28_HANDOFF_DEV/frontend/COSTERA.html était absente de cette copie. Ne pas affirmer une conformité exacte sans retrouver le fichier et refaire la comparaison. Le rapport local recovered-live/ui-v1428/calendrier/Comparaison-calendrier.html compare les écrans du CRM avant et après. Les captures et sauvegardes restent privées.
+
+
+## Accès à la maquette · 16 décembre 2026
+
+L’original interactif COSTERA_V1_4_28_HANDOFF_DEV/frontend/COSTERA.html est absent de la copie de travail. La recherche dans les fichiers locaux, les archives examinées et l’historique Git du site n’a pas permis de le restaurer. Empreinte SHA-256 relevée lors du comparatif du 14 décembre pour vérifier une éventuelle copie retrouvée — 6f6422bb7deeebfb5663fdcfb83253fd5ecaf188bc6d6c08ddbe3c4dcbab26c0.
+
+Une consultation locale de cinq captures historiques est disponible à la racine du projet dans Costera-Apercu-maquette.html. Le calendrier est un agrandissement du tableau de bord en résolution réduite. La vue montre notamment des filtres par catégorie et un bouton Rappel, différences à vérifier avec le prototype dès sa récupération. Les six vues de la galerie, leur zoom et le lien vers le comparatif du CRM ont été testés sous Chrome en 1 440 et 390 px. Ne pas utiliser cette galerie comme source du prototype ni publier les captures. Aucune modification du CRM ou de la production pour cette recherche.
