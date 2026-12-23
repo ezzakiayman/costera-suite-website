@@ -1099,3 +1099,10 @@ Contrôles sur Atlas et Cèdre à 1440 et 390 px avec émulation tactile, contr�
 Maquette COSTERA.html (SHA-256 6f6422bb7dee) testée hors ligne en 1440 et 390 px. Notifications, Compteur des tâches, Mes Todo et Exprimez-vous s’ouvrent sur 342 px et se ferment par la croix, Échap et clic extérieur. Le quatrième bouton ouvre le formulaire d’annonce. Fermer efface le brouillon dans la maquette et Publier simule uniquement l’envoi. Le CRM charge les départements réels, vise tous les départements par défaut et propose le fil d’actualité à la place de l’avis technique. Toute vérification de la diffusion réelle reste à faire en environnement isolé.
 
 Comparaison locale dans recovered-live/ui-v1428/profil-admin/Comparaison-4-fenetres.html, essais de référence dans audit-4.cjs et audit-4.json. Les captures CRM proviennent de la recette précédente. Analyse seule, aucune annonce envoyée, aucun changement applicatif ni déploiement.
+
+
+## Reprise par un développeur · 23 décembre 2026
+
+Le guide de reprise distingue le dépôt de la vitrine, la copie CRM de recette à obtenir et la maquette de référence. Le paquet local de transmission inclut le skill et ses références, son script public et les empreintes de contrôle. Exclure systématiquement le répertoire privé et les documents d’accès. Sur un nouveau poste, prévoir des droits nominatifs et un environnement de recette isolé.
+
+Les empreintes locales de COSTERA.html et des trois vues de profil-admin/release correspondent aux références du 16 décembre. Cette préparation documentaire ne valide ni le serveur actuel ni les accès. Aucun déploiement ni envoi à un tiers.
